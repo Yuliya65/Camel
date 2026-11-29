@@ -1,4 +1,4 @@
-FROM python:3.10-bookworm
+FROM python:3.15-bookworm@sha256:2bf848386eab766326ae3fc2f061788ae858d7945aefce74967d4a861ebdad12
 
 RUN pip install uv
 RUN groupadd -r appuser && useradd -r -g appuser appuser
